@@ -1,172 +1,226 @@
-using UnityEngine;
-using System.IO.Ports;
+using System;
+using System.Collections.Concurrent;
 using System.Collections.Generic;
+using System.Diagnostics;
+using System.IO.Ports;
+using System.Threading;
+using UnityEngine;
 
+// Recibe por USB lo que manda el mando (Arduino) y se lo cuenta al resto del juego.
+//
+// Mensajes que entiende, uno por línea:
+//   BTN,1 ... BTN,4   se ha pulsado el botón de ese carril
+//   BTN,5             se ha pulsado la palanca del joystick (pausa / volver)
+//   JOY,512,1023      posición del joystick, cada eje de 0 a 1023
+//
+// El puerto se lee en un hilo aparte: así el juego no se para nunca a esperar al cable
+// y cada pulsación llega con la hora exacta en la que se recibió.
+[DefaultExecutionOrder(-50)]
 public class ArduinoReceiver : MonoBehaviour
 {
     [Header("Conexión Puerto USB")]
     public string puertoCom = "COM8"; // Asegúrate de que coincida con tu puerto real
     public int baudios = 115200;
+    [Tooltip("Si el puerto de arriba no existe, prueba los demás hasta encontrar el mando")]
+    public bool probarOtrosPuertos = true;
 
-    [Header("Referencias Visuales (Arrastrar en el Inspector)")]
-    public GameObject prefabTecla;          // El prefab de la tecla negra
-    public Transform[] posicionesCarriles;  // Array con los 4 Transforms (puntos de salida arriba)
-    public Collider2D zonaPulsacion;       // Collider 2D de la HitZone inferior
+    [Header("Joystick")]
+    [Range(0.1f, 0.9f)] public float zonaMuerta = 0.45f;
+    public bool invertirX = false;
+    public bool invertirY = false;
+    public bool intercambiarEjes = false;
 
-    [Header("Ajustes de Jugabilidad")]
-    public float velocidadCaida = 6f;       // Velocidad a la que bajan las teclas
-    public float intervaloSpawn = 1.0f;     // Cada cuántos segundos cae una nueva tecla
-    public int puntos = 0;
+    // ---- Eventos a los que se apunta el resto del juego ----
+    public event Action<int, double> AlPulsarBoton;      // carril (0 a 3) y hora de la pulsación
+    public event Action<Direccion> AlCambiarDireccion;   // el joystick apunta a otro sitio
+    public event Action AlPulsarPausa;                   // palanca del joystick pulsada
 
-    private float temporizadorSpawn = 0f;
-    private SerialPort puertoSerie;
-    private List<GameObject> teclasActivas = new List<GameObject>();
+    // ---- Estado que se puede consultar ----
+    public bool Conectado { get { return conectado; } }
+    public string PuertoActivo { get { return puertoActivo; } }
+    public bool HayJoystick { get; private set; }
+    public Vector2 Eje { get; private set; }
+    public Direccion DireccionActual { get; private set; } = Direccion.Ninguna;
 
-    void Start()
+    // Reloj de precisión que se puede usar desde cualquier hilo (en segundos)
+    public static double Ahora { get { return Stopwatch.GetTimestamp() / (double)Stopwatch.Frequency; } }
+
+    private struct Mensaje { public string texto; public double hora; }
+
+    private const double REBOTE = 0.035;        // dos pulsaciones más juntas que esto son rebote del botón
+    private const int MUESTRAS_CENTRO = 15;     // lecturas con las que se calcula el centro del joystick
+
+    private readonly ConcurrentQueue<Mensaje> cola = new ConcurrentQueue<Mensaje>();
+    private Thread hilo;
+    private volatile bool salir;
+    private volatile bool conectado;
+    private volatile string puertoActivo = "";
+
+    private readonly double[] ultimaPulsacion = { -1, -1, -1, -1 };
+    private readonly double[] ultimaVezApuntando = { -1, -1, -1, -1 };
+    private Vector2 centro = new Vector2(512f, 512f);
+    private Vector2 sumaCentro;
+    private int muestras;
+
+    void OnEnable()
     {
-        // Conectar al puerto Serie
-        puertoSerie = new SerialPort(puertoCom, baudios);
-        puertoSerie.ReadTimeout = 10;
+        salir = false;
+        hilo = new Thread(BucleDeLectura) { IsBackground = true, Name = "Lectura Arduino" };
+        hilo.Start();
+    }
 
-        try
-        {
-            puertoSerie.Open();
-            Debug.Log("<color=green>Conectado a Arduino con éxito en " + puertoCom + "</color>");
-        }
-        catch (System.Exception e)
-        {
-            Debug.LogError("Error al abrir el puerto " + puertoCom + ": " + e.Message);
-        }
+    void OnDisable()
+    {
+        salir = true;
+        if (hilo != null) hilo.Join(400);
+        conectado = false;
     }
 
     void Update()
     {
-        // 1. Escuchar los mensajes del Arduino por USB
-        LeerPuertoSerie();
+        Mensaje m;
+        while (cola.TryDequeue(out m)) RecibirLinea(m.texto, m.hora);
 
-        // 2. Mover las teclas hacia abajo cada frame
-        MoverTeclas();
+        if (DireccionActual != Direccion.Ninguna) ultimaVezApuntando[(int)DireccionActual] = Ahora;
+    }
 
-        // 3. Generar teclas continuamente de forma automática
-        temporizadorSpawn += Time.deltaTime;
-        if (temporizadorSpawn >= intervaloSpawn)
+    // Interpreta una línea. También la llama el simulador, así que el juego
+    // no distingue si la línea viene del cable o de una prueba.
+    public void RecibirLinea(string linea, double hora)
+    {
+        string[] partes = linea.Trim().Split(',');
+
+        if (partes[0] == "BTN" && partes.Length >= 2)
         {
-            temporizadorSpawn = 0f;
-            if (posicionesCarriles != null && posicionesCarriles.Length > 0)
+            int numero;
+            if (!int.TryParse(partes[1], out numero)) return;
+
+            if (numero == 5)
             {
-                int carrilAleatorio = Random.Range(0, posicionesCarriles.Length);
-                SpawnTecla(carrilAleatorio);
+                if (AlPulsarPausa != null) AlPulsarPausa();
             }
+            else if (numero >= 1 && numero <= 4)
+            {
+                int carril = numero - 1;
+                if (hora - ultimaPulsacion[carril] < REBOTE) return;
+                ultimaPulsacion[carril] = hora;
+                if (AlPulsarBoton != null) AlPulsarBoton(carril, hora);
+            }
+        }
+        else if (partes[0] == "JOY" && partes.Length >= 3)
+        {
+            int x, y;
+            if (int.TryParse(partes[1], out x) && int.TryParse(partes[2], out y)) MoverJoystick(x, y);
         }
     }
 
-    void LeerPuertoSerie()
+    // ¿Apuntaba el joystick a esa dirección cuando se pulsó? Se perdona un pequeño margen
+    // porque nadie suelta la palanca y pulsa el botón en el mismo milisegundo.
+    public bool ApuntaA(Direccion direccion, double hora, double margen)
     {
-        if (puertoSerie != null && puertoSerie.IsOpen)
+        if (DireccionActual == direccion) return true;
+        return ultimaVezApuntando[(int)direccion] >= hora - margen;
+    }
+
+    private void MoverJoystick(int x, int y)
+    {
+        Vector2 crudo = new Vector2(x, y);
+        HayJoystick = true;
+
+        // Ningún joystick barato descansa justo en 512: las primeras lecturas sirven para saber su centro real
+        if (muestras < MUESTRAS_CENTRO)
         {
-            try
+            if ((crudo - new Vector2(512f, 512f)).magnitude < 130f)
             {
-                string linea = puertoSerie.ReadLine().Trim();
-                if (!string.IsNullOrEmpty(linea))
+                sumaCentro += crudo;
+                muestras++;
+                if (muestras == MUESTRAS_CENTRO) centro = sumaCentro / MUESTRAS_CENTRO;
+            }
+        }
+
+        Vector2 eje = (crudo - centro) / 512f;
+        if (intercambiarEjes) eje = new Vector2(eje.y, eje.x);
+        if (invertirX) eje.x = -eje.x;
+        if (invertirY) eje.y = -eje.y;
+        Eje = Vector2.ClampMagnitude(eje, 1f);
+
+        Direccion nueva = DireccionUtil.DesdeEje(Eje, zonaMuerta);
+        if (nueva == DireccionActual) return;
+
+        if (DireccionActual != Direccion.Ninguna) ultimaVezApuntando[(int)DireccionActual] = Ahora;
+        DireccionActual = nueva;
+        if (AlCambiarDireccion != null) AlCambiarDireccion(nueva);
+    }
+
+    // ------------------------------------------------------------------ hilo de lectura
+
+    private void BucleDeLectura()
+    {
+        while (!salir)
+        {
+            foreach (string nombre in PuertosAProbar())
+            {
+                if (salir) return;
+                LeerPuerto(nombre, nombre == puertoCom);
+            }
+            for (int i = 0; i < 10 && !salir; i++) Thread.Sleep(100); // reintenta cada segundo
+        }
+    }
+
+    private List<string> PuertosAProbar()
+    {
+        List<string> existentes = new List<string>(SerialPort.GetPortNames());
+        List<string> lista = new List<string>();
+        if (existentes.Contains(puertoCom)) lista.Add(puertoCom);
+        if (probarOtrosPuertos)
+            foreach (string p in existentes)
+                if (!lista.Contains(p)) lista.Add(p);
+        return lista;
+    }
+
+    private void LeerPuerto(string nombre, bool esElElegido)
+    {
+        SerialPort puerto = new SerialPort(nombre, baudios) { ReadTimeout = 100, NewLine = "\n", DtrEnable = true, RtsEnable = true };
+        try
+        {
+            puerto.Open();
+
+            // En un puerto que no es el elegido solo nos quedamos si de verdad habla como el mando
+            double limite = Ahora + 3.0;
+            if (esElElegido) Conectar(nombre);
+
+            while (!salir)
+            {
+                try
                 {
-                    ProcesarComando(linea);
+                    string linea = puerto.ReadLine();
+                    bool esDelMando = linea.StartsWith("BTN") || linea.StartsWith("JOY");
+                    if (esDelMando && !conectado) Conectar(nombre);
+                    if (esDelMando) cola.Enqueue(new Mensaje { texto = linea, hora = Ahora });
                 }
-            }
-            catch (System.TimeoutException)
-            {
-                // Sin datos en este frame
-            }
-        }
-    }
-
-    void ProcesarComando(string comando)
-    {
-        switch (comando)
-        {
-            case "BTN,1": IntentarGolpeCarril(0); break;
-            case "BTN,2": IntentarGolpeCarril(1); break;
-            case "BTN,3": IntentarGolpeCarril(2); break;
-            case "BTN,4": IntentarGolpeCarril(3); break;
-        }
-    }
-
-    // Llama a esta función para hacer aparecer una nueva tecla en un carril (0 a 3)
-    public void SpawnTecla(int indiceCarril)
-    {
-        if (prefabTecla == null)
-        {
-            Debug.LogWarning("¡Atención! Falta arrastrar el PrefabTecla en el Inspector de ArduinoReceiver.");
-            return;
-        }
-
-        if (posicionesCarriles == null || indiceCarril < 0 || indiceCarril >= posicionesCarriles.Length) return;
-        if (posicionesCarriles[indiceCarril] == null) return;
-
-        Vector3 posSalida = posicionesCarriles[indiceCarril].position;
-        GameObject nuevaTecla = Instantiate(prefabTecla, posSalida, Quaternion.identity);
-
-        // Etiquetar a qué carril pertenece
-        nuevaTecla.name = "Tecla_Carril_" + indiceCarril;
-        teclasActivas.Add(nuevaTecla);
-    }
-
-    void MoverTeclas()
-    {
-        for (int i = teclasActivas.Count - 1; i >= 0; i--)
-        {
-            GameObject tecla = teclasActivas[i];
-            if (tecla != null)
-            {
-                tecla.transform.Translate(Vector3.down * velocidadCaida * Time.deltaTime);
-
-                // Si la tecla sobrepasa la zona inferior sin ser destruida -> Fallo
-                if (zonaPulsacion != null && tecla.transform.position.y < (zonaPulsacion.bounds.min.y - 0.5f))
+                catch (TimeoutException)
                 {
-                    Debug.Log("<color=red>¡FALLO! Una tecla ha caído al vacío.</color>");
-                    Destroy(tecla);
-                    teclasActivas.RemoveAt(i);
+                    // No ha llegado nada en este momento, se sigue escuchando
                 }
+                if (!conectado && Ahora > limite) break;
             }
+        }
+        catch (Exception)
+        {
+            // Puerto ocupado o cable desenchufado: el bucle principal lo volverá a intentar
+        }
+        finally
+        {
+            conectado = false;
+            puertoActivo = "";
+            try { if (puerto.IsOpen) puerto.Close(); } catch (Exception) { }
         }
     }
 
-    void IntentarGolpeCarril(int indiceCarril)
+    private void Conectar(string nombre)
     {
-        bool acierto = false;
-
-        for (int i = 0; i < teclasActivas.Count; i++)
-        {
-            GameObject tecla = teclasActivas[i];
-            if (tecla == null) continue;
-
-            // Comprobar si la tecla pertenece al carril presionado
-            if (tecla.name == "Tecla_Carril_" + indiceCarril)
-            {
-                // Comprobar si la posición de la tecla está dentro de la Zona de Pulsación
-                if (zonaPulsacion != null && zonaPulsacion.bounds.Contains(tecla.transform.position))
-                {
-                    Debug.Log("<color=cyan>¡HIT! Acierto en Carril " + (indiceCarril + 1) + "</color>");
-                    puntos += 10;
-                    acierto = true;
-
-                    Destroy(tecla);
-                    teclasActivas.RemoveAt(i);
-                    break;
-                }
-            }
-        }
-
-        if (!acierto)
-        {
-            Debug.Log("Pulsación a destiempo en el carril: " + (indiceCarril + 1));
-        }
-    }
-
-    void OnApplicationQuit()
-    {
-        if (puertoSerie != null && puertoSerie.IsOpen)
-        {
-            puertoSerie.Close();
-        }
+        puertoActivo = nombre;
+        conectado = true;
+        UnityEngine.Debug.Log("<color=green>Conectado a Arduino con éxito en " + nombre + "</color>");
     }
 }

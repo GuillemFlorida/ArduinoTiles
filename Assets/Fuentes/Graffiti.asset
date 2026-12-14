@@ -1,0 +1,129 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4dd6442c2a34490429d07ab32f4bc75a, type: 3}
+  m_Name: Graffiti
+  m_EditorClassIdentifier: Assembly-CSharp::FuenteGraffiti
+  atlas: {fileID: 2800000, guid: 6e186f36a6210d74cb60a5109d6b2656, type: 3}
+  columnas: 12
+  filas: 5
+  celda: {x: 150, y: 200}
+  letras:
+  - caracter: A
+    ancho: 84
+  - caracter: B
+    ancho: 78
+  - caracter: C
+    ancho: 76
+  - caracter: D
+    ancho: 80
+  - caracter: E
+    ancho: 72
+  - caracter: F
+    ancho: 70
+  - caracter: G
+    ancho: 82
+  - caracter: H
+    ancho: 82
+  - caracter: I
+    ancho: 40
+  - caracter: J
+    ancho: 70
+  - caracter: K
+    ancho: 82
+  - caracter: L
+    ancho: 68
+  - caracter: M
+    ancho: 104
+  - caracter: N
+    ancho: 86
+  - caracter: "\xD1"
+    ancho: 86
+  - caracter: O
+    ancho: 84
+  - caracter: P
+    ancho: 76
+  - caracter: Q
+    ancho: 86
+  - caracter: R
+    ancho: 82
+  - caracter: S
+    ancho: 76
+  - caracter: T
+    ancho: 76
+  - caracter: U
+    ancho: 82
+  - caracter: V
+    ancho: 82
+  - caracter: W
+    ancho: 110
+  - caracter: X
+    ancho: 84
+  - caracter: Y
+    ancho: 80
+  - caracter: Z
+    ancho: 76
+  - caracter: 0
+    ancho: 80
+  - caracter: 1
+    ancho: 50
+  - caracter: 2
+    ancho: 76
+  - caracter: 3
+    ancho: 74
+  - caracter: 4
+    ancho: 78
+  - caracter: 5
+    ancho: 74
+  - caracter: 6
+    ancho: 78
+  - caracter: 7
+    ancho: 72
+  - caracter: 8
+    ancho: 78
+  - caracter: 9
+    ancho: 78
+  - caracter: '!'
+    ancho: 42
+  - caracter: "\xA1"
+    ancho: 42
+  - caracter: '?'
+    ancho: 72
+  - caracter: "\xBF"
+    ancho: 72
+  - caracter: '%'
+    ancho: 96
+  - caracter: .
+    ancho: 36
+  - caracter: ','
+    ancho: 36
+  - caracter: ':'
+    ancho: 36
+  - caracter: '-'
+    ancho: 58
+  - caracter: +
+    ancho: 70
+  - caracter: ''''
+    ancho: 34
+  - caracter: /
+    ancho: 66
+  - caracter: x
+    ancho: 62
+  - caracter: "\xC1"
+    ancho: 84
+  - caracter: "\xC9"
+    ancho: 72
+  - caracter: "\xCD"
+    ancho: 40
+  - caracter: "\xD3"
+    ancho: 84
+  - caracter: "\xDA"
+    ancho: 82

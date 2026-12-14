@@ -1,0 +1,3029 @@
+fileFormatVersion: 2
+guid: 6e186f36a6210d74cb60a5109d6b2656
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4080117530181589493
+    second: alfabeto_0
+  - first:
+      213: -4910341733636251622
+    second: alfabeto_1
+  - first:
+      213: 3731846487265077264
+    second: alfabeto_2
+  - first:
+      213: -4124033473566618565
+    second: alfabeto_3
+  - first:
+      213: -4194683737938856390
+    second: alfabeto_4
+  - first:
+      213: 8522755912518869496
+    second: alfabeto_5
+  - first:
+      213: -4729934598712742493
+    second: alfabeto_6
+  - first:
+      213: -6508981563061215937
+    second: alfabeto_7
+  - first:
+      213: 4118832957439841392
+    second: alfabeto_8
+  - first:
+      213: 6270864837804144634
+    second: alfabeto_9
+  - first:
+      213: -5411313473383977573
+    second: alfabeto_10
+  - first:
+      213: -5964111451623833721
+    second: alfabeto_11
+  - first:
+      213: -2750045839342542289
+    second: alfabeto_12
+  - first:
+      213: -8120217998851023016
+    second: alfabeto_13
+  - first:
+      213: -1395183331403668402
+    second: alfabeto_14
+  - first:
+      213: -3674896987344120983
+    second: alfabeto_15
+  - first:
+      213: 850359935841787287
+    second: alfabeto_16
+  - first:
+      213: -563976166233715146
+    second: alfabeto_17
+  - first:
+      213: 5995275277183425399
+    second: alfabeto_18
+  - first:
+      213: -4811468448132140166
+    second: alfabeto_19
+  - first:
+      213: -8172351584485661730
+    second: alfabeto_20
+  - first:
+      213: -6689790656352869043
+    second: alfabeto_21
+  - first:
+      213: -3395500486910097211
+    second: alfabeto_22
+  - first:
+      213: 6782149054696506811
+    second: alfabeto_23
+  - first:
+      213: 172554364985530952
+    second: alfabeto_24
+  - first:
+      213: 2937806935911273342
+    second: alfabeto_25
+  - first:
+      213: 5628159530672650398
+    second: alfabeto_26
+  - first:
+      213: 8003263849022707707
+    second: alfabeto_27
+  - first:
+      213: -6606934838775142949
+    second: alfabeto_28
+  - first:
+      213: 7484725198021622394
+    second: alfabeto_29
+  - first:
+      213: -5893438123759103946
+    second: alfabeto_30
+  - first:
+      213: 5215557969921696596
+    second: alfabeto_31
+  - first:
+      213: 6523260886106968615
+    second: alfabeto_32
+  - first:
+      213: 2760354903790385550
+    second: alfabeto_33
+  - first:
+      213: -8230634384596862215
+    second: alfabeto_34
+  - first:
+      213: 4914759255496612247
+    second: alfabeto_35
+  - first:
+      213: -7878820527836940527
+    second: alfabeto_36
+  - first:
+      213: -333935777509632478
+    second: alfabeto_37
+  - first:
+      213: -8281132355701730279
+    second: alfabeto_38
+  - first:
+      213: 8109541473685767406
+    second: alfabeto_39
+  - first:
+      213: -145479317636329059
+    second: alfabeto_40
+  - first:
+      213: 9126683492885893347
+    second: alfabeto_41
+  - first:
+      213: -5321814128467896403
+    second: alfabeto_42
+  - first:
+      213: 6872344977467643380
+    second: alfabeto_43
+  - first:
+      213: -5443993466355156215
+    second: alfabeto_44
+  - first:
+      213: -5179560953711930914
+    second: alfabeto_45
+  - first:
+      213: -5820951705740913177
+    second: alfabeto_46
+  - first:
+      213: -3375487789525318801
+    second: alfabeto_47
+  - first:
+      213: -3458905842150525426
+    second: alfabeto_48
+  - first:
+      213: 71366348696199606
+    second: alfabeto_49
+  - first:
+      213: -620578646279154505
+    second: alfabeto_50
+  - first:
+      213: -3498914203750550325
+    second: alfabeto_51
+  - first:
+      213: 8190272627559277773
+    second: alfabeto_52
+  - first:
+      213: -9075398254349787273
+    second: alfabeto_53
+  - first:
+      213: 2546959010538141774
+    second: alfabeto_54
+  - first:
+      213: -2066796684770694600
+    second: alfabeto_55
+  - first:
+      213: -1981465508395147355
+    second: alfabeto_56
+  - first:
+      213: -5831864714921047664
+    second: alfabeto_57
+  - first:
+      213: 609568436819996463
+    second: alfabeto_58
+  - first:
+      213: -4894723519876887986
+    second: alfabeto_59
+  - first:
+      213: 8510756758800964835
+    second: alfabeto_60
+  - first:
+      213: -4592349715521842131
+    second: alfabeto_61
+  - first:
+      213: -1709223309906523154
+    second: alfabeto_62
+  - first:
+      213: -373911965762663053
+    second: alfabeto_63
+  - first:
+      213: 3703899429383666515
+    second: alfabeto_64
+  - first:
+      213: 4047175989879611621
+    second: alfabeto_65
+  - first:
+      213: 6326618994857445989
+    second: alfabeto_66
+  - first:
+      213: 9086707356011378460
+    second: alfabeto_67
+  - first:
+      213: -4404951536090985051
+    second: alfabeto_68
+  - first:
+      213: 4407249795936604101
+    second: alfabeto_69
+  - first:
+      213: 5173429397398053417
+    second: alfabeto_70
+  - first:
+      213: 4312582810042993966
+    second: alfabeto_71
+  - first:
+      213: 5499722432358585783
+    second: alfabeto_72
+  - first:
+      213: -2422125771599269475
+    second: alfabeto_73
+  - first:
+      213: -6897684521089762144
+    second: alfabeto_74
+  - first:
+      213: -4966619532773378462
+    second: alfabeto_75
+  - first:
+      213: 1074442051914448339
+    second: alfabeto_76
+  - first:
+      213: 7872115006165382518
+    second: alfabeto_77
+  - first:
+      213: 103482485229034864
+    second: alfabeto_78
+  - first:
+      213: 2248532595460878182
+    second: alfabeto_79
+  - first:
+      213: 6420866006833225053
+    second: alfabeto_80
+  - first:
+      213: 1311919184766784250
+    second: alfabeto_81
+  - first:
+      213: 2966572048908379904
+    second: alfabeto_82
+  - first:
+      213: -8414907933688848803
+    second: alfabeto_83
+  - first:
+      213: -544702965499580366
+    second: alfabeto_84
+  - first:
+      213: -2077388040241297090
+    second: alfabeto_85
+  - first:
+      213: 2535625699179864953
+    second: alfabeto_86
+  - first:
+      213: -2788842046759055991
+    second: alfabeto_87
+  - first:
+      213: -8485893719732574300
+    second: alfabeto_88
+  - first:
+      213: 2232113921816944099
+    second: alfabeto_89
+  - first:
+      213: 2016329915502763118
+    second: alfabeto_90
+  - first:
+      213: 5296830268505952128
+    second: alfabeto_91
+  - first:
+      213: 1614410909654472587
+    second: alfabeto_92
+  - first:
+      213: -7102663174676580282
+    second: alfabeto_93
+  - first:
+      213: -4783479460275853454
+    second: alfabeto_94
+  - first:
+      213: -9017150800685304219
+    second: alfabeto_95
+  - first:
+      213: 856612491545739725
+    second: alfabeto_96
+  - first:
+      213: 7735769692218886097
+    second: alfabeto_97
+  - first:
+      213: -1975592199989109589
+    second: alfabeto_98
+  - first:
+      213: 3662816368084438447
+    second: alfabeto_99
+  - first:
+      213: -7269403048682944842
+    second: alfabeto_100
+  - first:
+      213: 8657162461989786223
+    second: alfabeto_101
+  - first:
+      213: 3728361078532199591
+    second: alfabeto_102
+  - first:
+      213: 6290248368563295458
+    second: alfabeto_103
+  - first:
+      213: 4981895814853042163
+    second: alfabeto_104
+  - first:
+      213: -142757708639610938
+    second: alfabeto_105
+  - first:
+      213: 8859121173587878426
+    second: alfabeto_106
+  - first:
+      213: -8801717751310006752
+    second: alfabeto_107
+  - first:
+      213: 7520320668278933213
+    second: alfabeto_108
+  - first:
+      213: 6977670568368274747
+    second: alfabeto_109
+  - first:
+      213: -846500856146406036
+    second: alfabeto_110
+  - first:
+      213: -8226989669254630674
+    second: alfabeto_111
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: alfabeto_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1638
+        width: 116
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06aea349b28067c0800000000000000
+      internalID: -4080117530181589493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_1
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 1637
+        width: 110
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a10e5d89536fadbb0800000000000000
+      internalID: -4910341733636251622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_2
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 1635
+        width: 105
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01869b5ab9e2ac330800000000000000
+      internalID: 3731846487265077264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_3
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 1635
+        width: 103
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ccd36e76d74c6c0800000000000000
+      internalID: -4124033473566618565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_4
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 1634
+        width: 88
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36fb0f5d5d79c5c0800000000000000
+      internalID: -4194683737938856390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_5
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 1642
+        width: 88
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f12c01d859e64670800000000000000
+      internalID: 8522755912518869496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_6
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 1635
+        width: 109
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ada5e0fa85eb5eb0800000000000000
+      internalID: -4729934598712742493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_7
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 1642
+        width: 104
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d5b2421c37ba5a0800000000000000
+      internalID: -6508981563061215937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_8
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 1644
+        width: 55
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0749f5590c8092930800000000000000
+      internalID: 4118832957439841392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_9
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 1636
+        width: 96
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af7bdc37856960750800000000000000
+      internalID: 6270864837804144634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_10
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 1631
+        width: 109
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9da9aaf01727e4b0800000000000000
+      internalID: -5411313473383977573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_11
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1639
+        width: 88
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f3f15eb383b3da0800000000000000
+      internalID: -5964111451623833721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_12
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1461
+        width: 127
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2262f521efd5d9d0800000000000000
+      internalID: -2750045839342542289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_13
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 1453
+        width: 108
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f50c7b0c03f4f80800000000000000
+      internalID: -8120217998851023016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_14
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1452
+        width: 109
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e44632fe62053ace0800000000000000
+      internalID: -1395183331403668402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_15
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 1455
+        width: 111
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963533319a4200dc0800000000000000
+      internalID: -3674896987344120983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_16
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1461
+        width: 107
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79dd2133bd51dcb00800000000000000
+      internalID: 850359935841787287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_17
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 1449
+        width: 115
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e4ad53aaa5c28f0800000000000000
+      internalID: -563976166233715146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_18
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 1451
+        width: 107
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b133ba91f733350800000000000000
+      internalID: 5995275277183425399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_19
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 1456
+        width: 110
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a73751d40fa3a3db0800000000000000
+      internalID: -4811468448132140166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_20
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 1462
+        width: 89
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed3a12b6889f59e80800000000000000
+      internalID: -8172351584485661730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_21
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 1453
+        width: 109
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d452c5297d61923a0800000000000000
+      internalID: -6689790656352869043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_22
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 1454
+        width: 115
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8ce0b1c42c0e0d0800000000000000
+      internalID: -3395500486910097211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_23
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 1454
+        width: 142
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5cfe2c1a80f1e50800000000000000
+      internalID: 6782149054696506811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_24
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1272
+        width: 111
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ad76dd749056200800000000000000
+      internalID: 172554364985530952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_25
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 1284
+        width: 113
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e739ba1d7df25c820800000000000000
+      internalID: 2937806935911273342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_26
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 1275
+        width: 142
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e98f8fc164d3b1e40800000000000000
+      internalID: 5628159530672650398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_27
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 1272
+        width: 102
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf759bc411e411f60800000000000000
+      internalID: 8003263849022707707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_28
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 1282
+        width: 70
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5a7a8e4c37f44a0800000000000000
+      internalID: -6606934838775142949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_29
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 1277
+        width: 109
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a7e7d69e51fd760800000000000000
+      internalID: 7484725198021622394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_30
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 1276
+        width: 99
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630189f404d463ea0800000000000000
+      internalID: -5893438123759103946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_31
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 1283
+        width: 118
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 453e3a62752616840800000000000000
+      internalID: 5215557969921696596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_32
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 1276
+        width: 107
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7221b95d637478a50800000000000000
+      internalID: 6523260886106968615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_33
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 1276
+        width: 101
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e89fe66f820ce4620800000000000000
+      internalID: 2760354903790385550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_34
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 1274
+        width: 100
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fafcfd82a9e6cd80800000000000000
+      internalID: -8230634384596862215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_35
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 1276
+        width: 119
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 799507cd08bb43440800000000000000
+      internalID: 4914759255496612247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_36
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1095
+        width: 108
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1173935497ec8a290800000000000000
+      internalID: -7878820527836940527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_37
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 1103
+        width: 59
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2269ebbfd2f9d5bf0800000000000000
+      internalID: -333935777509632478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_38
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 1100
+        width: 59
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91497607ff1831d80800000000000000
+      internalID: -8281132355701730279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_39
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1100
+        width: 107
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4865e0101ea8070800000000000000
+      internalID: 8109541473685767406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_40
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 1094
+        width: 108
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91de16d4572bfdf0800000000000000
+      internalID: -145479317636329059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_41
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 1092
+        width: 109
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e092e2184e78ae70800000000000000
+      internalID: 9126683492885893347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_42
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 1149
+        width: 56
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da714001f3e1526b0800000000000000
+      internalID: -5321814128467896403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_43
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 1132
+        width: 65
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f516e388597f5f50800000000000000
+      internalID: 6872344977467643380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_44
+      rect:
+        serializedVersion: 2
+        x: 1534
+        y: 1119
+        width: 82
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90b7a5e29cc0374b0800000000000000
+      internalID: -5443993466355156215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_45
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 1161
+        width: 60
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1548d41c08e18b0800000000000000
+      internalID: -5179560953711930914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_46
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 1099
+        width: 56
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5db9ca343d73fa0800000000000000
+      internalID: -5820951705740913177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_47
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 1090
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63cca15dbbd721d0800000000000000
+      internalID: -3375487789525318801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_48
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 1107
+        width: 54
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e06381f667f7fffc0800000000000000
+      internalID: -3458905842150525426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_49
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 911
+        width: 98
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b124f6e05b8df000800000000000000
+      internalID: 71366348696199606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_50
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 915
+        width: 94
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b4965952034367f0800000000000000
+      internalID: -620578646279154505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_51
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 918
+        width: 117
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc431e9d11c517fc0800000000000000
+      internalID: -3498914203750550325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_52
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 916
+        width: 89
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc4a6439f81b9a170800000000000000
+      internalID: 8190272627559277773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_53
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 923
+        width: 71
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77fd7460f55bd0280800000000000000
+      internalID: -9075398254349787273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_54
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 916
+        width: 108
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e483b98c9bd985320800000000000000
+      internalID: 2546959010538141774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_55
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 914
+        width: 105
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83aa9459d534153e0800000000000000
+      internalID: -2066796684770694600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_56
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 741
+        width: 112
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af1b6d4e9b6084e0800000000000000
+      internalID: -1981465508395147355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_57
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 736
+        width: 106
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0990ff8b0fd011fa0800000000000000
+      internalID: -5831864714921047664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_58
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 736
+        width: 103
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f22fe734f957800800000000000000
+      internalID: 609568436819996463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_59
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 732
+        width: 101
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a0dfb54e2721cb0800000000000000
+      internalID: -4894723519876887986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_60
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 737
+        width: 88
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec16122e284c1670800000000000000
+      internalID: 8510756758800964835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_61
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 743
+        width: 88
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2454f9d342b440c0800000000000000
+      internalID: -4592349715521842131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_62
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 737
+        width: 104
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb443b947e9748e0800000000000000
+      internalID: -1709223309906523154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_63
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 742
+        width: 102
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37dc2775c099fcaf0800000000000000
+      internalID: -373911965762663053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_64
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 745
+        width: 52
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b7f2c28e4e66330800000000000000
+      internalID: 3703899429383666515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_65
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 735
+        width: 96
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0a344be157a2830800000000000000
+      internalID: 4047175989879611621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_66
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 730
+        width: 111
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a87b9b47aacc750800000000000000
+      internalID: 6326618994857445989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_67
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 737
+        width: 87
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c17bcf462387a1e70800000000000000
+      internalID: 9086707356011378460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_68
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 549
+        width: 132
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad4c769ae77ed2c0800000000000000
+      internalID: -4404951536090985051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_69
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 554
+        width: 111
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cfc63bb652b92d30800000000000000
+      internalID: 4407249795936604101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_70
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 557
+        width: 109
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 922697e70a6bbc740800000000000000
+      internalID: 5173429397398053417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_71
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 555
+        width: 108
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2d8119773f59db30800000000000000
+      internalID: 4312582810042993966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_72
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 561
+        width: 106
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b51bf7d960f25c40800000000000000
+      internalID: 5499722432358585783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_73
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 547
+        width: 119
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91b1869171e26ed0800000000000000
+      internalID: -2422125771599269475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_74
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 550
+        width: 106
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0acfbbb39708640a0800000000000000
+      internalID: -6897684521089762144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_75
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 554
+        width: 106
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266b68669d5031bb0800000000000000
+      internalID: -4966619532773378462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_76
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 562
+        width: 90
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd3a148a5f29ee00800000000000000
+      internalID: 1074442051914448339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_77
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 554
+        width: 107
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 675728dc3ee5f3d60800000000000000
+      internalID: 7872115006165382518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_78
+      rect:
+        serializedVersion: 2
+        x: 1517
+        y: 555
+        width: 116
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d1d84a5c4af6100800000000000000
+      internalID: 103482485229034864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_79
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 554
+        width: 144
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f255a7b74643f10800000000000000
+      internalID: 2248532595460878182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_80
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 372
+        width: 116
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ddcaf2d9f7b1950800000000000000
+      internalID: 6420866006833225053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_81
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 383
+        width: 114
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af25b063c8fd43210800000000000000
+      internalID: 1311919184766784250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_82
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 377
+        width: 146
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00769c79f816b2920800000000000000
+      internalID: 2966572048908379904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_83
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 377
+        width: 103
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e1cd281dd383b80800000000000000
+      internalID: -8414907933688848803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_84
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 382
+        width: 71
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 230bb41f983d078f0800000000000000
+      internalID: -544702965499580366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_85
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 377
+        width: 101
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39c5c87592ab23e0800000000000000
+      internalID: -2077388040241297090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_86
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 374
+        width: 109
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973a7fa932a503320800000000000000
+      internalID: 2535625699179864953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_87
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 383
+        width: 115
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98dc0443fea0c49d0800000000000000
+      internalID: -2788842046759055991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_88
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 375
+        width: 111
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a72f914f9c0c3a80800000000000000
+      internalID: -8485893719732574300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_89
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 374
+        width: 106
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed5a1029cf0afe10800000000000000
+      internalID: 2232113921816944099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_90
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 372
+        width: 102
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c198b00617bfb10800000000000000
+      internalID: 2016329915502763118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_91
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 375
+        width: 115
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f85ddb01f128940800000000000000
+      internalID: 5296830268505952128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_92
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 195
+        width: 106
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8758773b2a876610800000000000000
+      internalID: 1614410909654472587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_93
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 202
+        width: 59
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648772269754e6d90800000000000000
+      internalID: -7102663174676580282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_94
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 203
+        width: 55
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27761eb56caad9db0800000000000000
+      internalID: -4783479460275853454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_95
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 201
+        width: 106
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566f5072f15acd280800000000000000
+      internalID: -9017150800685304219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_96
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 195
+        width: 105
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc10fb4c58c43eb00800000000000000
+      internalID: 856612491545739725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_97
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 184
+        width: 115
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d780f89c89fa5b60800000000000000
+      internalID: 7735769692218886097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_98
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 252
+        width: 53
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bacdd9a7c594594e0800000000000000
+      internalID: -1975592199989109589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_99
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 229
+        width: 70
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fadc8219410f4d230800000000000000
+      internalID: 3662816368084438447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_100
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 218
+        width: 82
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b68c123174ed1b90800000000000000
+      internalID: -7269403048682944842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_101
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 258
+        width: 64
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f625fbd346b642870800000000000000
+      internalID: 8657162461989786223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_102
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 202
+        width: 51
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4dd40b5accdb330800000000000000
+      internalID: 3728361078532199591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_103
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 188
+        width: 65
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4123560937b4750800000000000000
+      internalID: 6290248368563295458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_104
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 208
+        width: 54
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff125039df332540800000000000000
+      internalID: 4981895814853042163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_105
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 10
+        width: 100
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c7569fce92d40ef0800000000000000
+      internalID: -142757708639610938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_106
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 15
+        width: 93
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12e8dd05cbe1fa70800000000000000
+      internalID: 8859121173587878426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_107
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 17
+        width: 118
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026cae3b6540ad580800000000000000
+      internalID: -8801717751310006752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_108
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 18
+        width: 89
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd64bcdadcb8d5860800000000000000
+      internalID: 7520320668278933213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_109
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 22
+        width: 73
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3df943a96aa5d060800000000000000
+      internalID: 6977670568368274747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_110
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 17
+        width: 108
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c65545fc4ff9044f0800000000000000
+      internalID: -846500856146406036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alfabeto_111
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 13
+        width: 105
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2f449fb7cd3dd80800000000000000
+      internalID: -8226989669254630674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      alfabeto_0: -4080117530181589493
+      alfabeto_1: -4910341733636251622
+      alfabeto_10: -5411313473383977573
+      alfabeto_100: -7269403048682944842
+      alfabeto_101: 8657162461989786223
+      alfabeto_102: 3728361078532199591
+      alfabeto_103: 6290248368563295458
+      alfabeto_104: 4981895814853042163
+      alfabeto_105: -142757708639610938
+      alfabeto_106: 8859121173587878426
+      alfabeto_107: -8801717751310006752
+      alfabeto_108: 7520320668278933213
+      alfabeto_109: 6977670568368274747
+      alfabeto_11: -5964111451623833721
+      alfabeto_110: -846500856146406036
+      alfabeto_111: -8226989669254630674
+      alfabeto_12: -2750045839342542289
+      alfabeto_13: -8120217998851023016
+      alfabeto_14: -1395183331403668402
+      alfabeto_15: -3674896987344120983
+      alfabeto_16: 850359935841787287
+      alfabeto_17: -563976166233715146
+      alfabeto_18: 5995275277183425399
+      alfabeto_19: -4811468448132140166
+      alfabeto_2: 3731846487265077264
+      alfabeto_20: -8172351584485661730
+      alfabeto_21: -6689790656352869043
+      alfabeto_22: -3395500486910097211
+      alfabeto_23: 6782149054696506811
+      alfabeto_24: 172554364985530952
+      alfabeto_25: 2937806935911273342
+      alfabeto_26: 5628159530672650398
+      alfabeto_27: 8003263849022707707
+      alfabeto_28: -6606934838775142949
+      alfabeto_29: 7484725198021622394
+      alfabeto_3: -4124033473566618565
+      alfabeto_30: -5893438123759103946
+      alfabeto_31: 5215557969921696596
+      alfabeto_32: 6523260886106968615
+      alfabeto_33: 2760354903790385550
+      alfabeto_34: -8230634384596862215
+      alfabeto_35: 4914759255496612247
+      alfabeto_36: -7878820527836940527
+      alfabeto_37: -333935777509632478
+      alfabeto_38: -8281132355701730279
+      alfabeto_39: 8109541473685767406
+      alfabeto_4: -4194683737938856390
+      alfabeto_40: -145479317636329059
+      alfabeto_41: 9126683492885893347
+      alfabeto_42: -5321814128467896403
+      alfabeto_43: 6872344977467643380
+      alfabeto_44: -5443993466355156215
+      alfabeto_45: -5179560953711930914
+      alfabeto_46: -5820951705740913177
+      alfabeto_47: -3375487789525318801
+      alfabeto_48: -3458905842150525426
+      alfabeto_49: 71366348696199606
+      alfabeto_5: 8522755912518869496
+      alfabeto_50: -620578646279154505
+      alfabeto_51: -3498914203750550325
+      alfabeto_52: 8190272627559277773
+      alfabeto_53: -9075398254349787273
+      alfabeto_54: 2546959010538141774
+      alfabeto_55: -2066796684770694600
+      alfabeto_56: -1981465508395147355
+      alfabeto_57: -5831864714921047664
+      alfabeto_58: 609568436819996463
+      alfabeto_59: -4894723519876887986
+      alfabeto_6: -4729934598712742493
+      alfabeto_60: 8510756758800964835
+      alfabeto_61: -4592349715521842131
+      alfabeto_62: -1709223309906523154
+      alfabeto_63: -373911965762663053
+      alfabeto_64: 3703899429383666515
+      alfabeto_65: 4047175989879611621
+      alfabeto_66: 6326618994857445989
+      alfabeto_67: 9086707356011378460
+      alfabeto_68: -4404951536090985051
+      alfabeto_69: 4407249795936604101
+      alfabeto_7: -6508981563061215937
+      alfabeto_70: 5173429397398053417
+      alfabeto_71: 4312582810042993966
+      alfabeto_72: 5499722432358585783
+      alfabeto_73: -2422125771599269475
+      alfabeto_74: -6897684521089762144
+      alfabeto_75: -4966619532773378462
+      alfabeto_76: 1074442051914448339
+      alfabeto_77: 7872115006165382518
+      alfabeto_78: 103482485229034864
+      alfabeto_79: 2248532595460878182
+      alfabeto_8: 4118832957439841392
+      alfabeto_80: 6420866006833225053
+      alfabeto_81: 1311919184766784250
+      alfabeto_82: 2966572048908379904
+      alfabeto_83: -8414907933688848803
+      alfabeto_84: -544702965499580366
+      alfabeto_85: -2077388040241297090
+      alfabeto_86: 2535625699179864953
+      alfabeto_87: -2788842046759055991
+      alfabeto_88: -8485893719732574300
+      alfabeto_89: 2232113921816944099
+      alfabeto_9: 6270864837804144634
+      alfabeto_90: 2016329915502763118
+      alfabeto_91: 5296830268505952128
+      alfabeto_92: 1614410909654472587
+      alfabeto_93: -7102663174676580282
+      alfabeto_94: -4783479460275853454
+      alfabeto_95: -9017150800685304219
+      alfabeto_96: 856612491545739725
+      alfabeto_97: 7735769692218886097
+      alfabeto_98: -1975592199989109589
+      alfabeto_99: 3662816368084438447
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

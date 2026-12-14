@@ -1,0 +1,470 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 242feeac2577ab04ab2e2a4ed82894c5, type: 3}
+  m_Name: 1 CHISPAZO
+  m_EditorClassIdentifier: Assembly-CSharp::Cancion
+  id: chispazo
+  nombre: CHISPAZO
+  nombreRival: Ledy
+  dificultad: "F\xC1CIL"
+  nivel: 1
+  color: {r: 0.18431373, g: 0.827451, b: 0.627451, a: 1}
+  musica: {fileID: 8300000, guid: 16343a23903119c41ba92786d06b4305, type: 3}
+  bpm: 100
+  duracion: 67.2
+  tiempoVisible: 1.95
+  notas:
+  - tiempo: 9.6
+    carril: 0
+    direccion: 2
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: cf2e3b4718b030a40821d0d72b83e5f0, type: 3}
+  - tiempo: 10.2
+    carril: 2
+    direccion: 2
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 0e0b2f6a7490f8c4dbd4b9e64de826e5, type: 3}
+  - tiempo: 10.8
+    carril: 1
+    direccion: 2
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: cf2e3b4718b030a40821d0d72b83e5f0, type: 3}
+  - tiempo: 11.4
+    carril: 2
+    direccion: 1
+    duracion: 0.3
+    sonido: {fileID: 8300000, guid: 4958e55bd5bdf1c4f849987cf41ef060, type: 3}
+  - tiempo: 11.7
+    carril: 3
+    direccion: 1
+    duracion: 0.3
+    sonido: {fileID: 8300000, guid: 93363317fd8f30b4597e4c35920cd49f, type: 3}
+  - tiempo: 12
+    carril: 2
+    direccion: 1
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: fb2065bc628d4c147a39cbc98e7a726e, type: 3}
+  - tiempo: 12.6
+    carril: 0
+    direccion: 2
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: ea07df3b42ca22d4e9cca5f22ae9b6a1, type: 3}
+  - tiempo: 13.2
+    carril: 2
+    direccion: 2
+    duracion: 1.2
+    sonido: {fileID: 8300000, guid: d04d250b18e96114dabdc987f6d4cd8a, type: 3}
+  - tiempo: 19.2
+    carril: 0
+    direccion: 2
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: ea07df3b42ca22d4e9cca5f22ae9b6a1, type: 3}
+  - tiempo: 19.8
+    carril: 3
+    direccion: 3
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 169a68baf2a17874f8fd2d718b5bf5c5, type: 3}
+  - tiempo: 20.4
+    carril: 1
+    direccion: 3
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: ea7a1931840702543adf59c9ec809aba, type: 3}
+  - tiempo: 21
+    carril: 3
+    direccion: 3
+    duracion: 0.3
+    sonido: {fileID: 8300000, guid: 590c25376c99ee84ebd75c69ca8cf14b, type: 3}
+  - tiempo: 21.3
+    carril: 2
+    direccion: 3
+    duracion: 0.3
+    sonido: {fileID: 8300000, guid: e38e5e3db53bbde408aeca67943ba9d2, type: 3}
+  - tiempo: 21.6
+    carril: 1
+    direccion: 3
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: ef7cdde3458ae3545a90736f60af273f, type: 3}
+  - tiempo: 22.2
+    carril: 0
+    direccion: 2
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: bc3c7def389882e4d8e06dd14a364ab7, type: 3}
+  - tiempo: 22.8
+    carril: 2
+    direccion: 2
+    duracion: 1.2
+    sonido: {fileID: 8300000, guid: b94f451cbf0c3d54dbf0c152ef4e9467, type: 3}
+  - tiempo: 24
+    carril: 0
+    direccion: 2
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 7450558ec24b1614d9e403f7b12f7959, type: 3}
+  - tiempo: 24.6
+    carril: 1
+    direccion: 0
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 8e0dbc04e554af54ba5d4ced030bd8a1, type: 3}
+  - tiempo: 25.2
+    carril: 3
+    direccion: 0
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: ebe0c6975a3e1d54d925bd2d0d9085cb, type: 3}
+  - tiempo: 26.4
+    carril: 3
+    direccion: 0
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: e9824406a5c29674ca94cafb580165e1, type: 3}
+  - tiempo: 27
+    carril: 2
+    direccion: 3
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 169a68baf2a17874f8fd2d718b5bf5c5, type: 3}
+  - tiempo: 27.6
+    carril: 1
+    direccion: 3
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: ea7a1931840702543adf59c9ec809aba, type: 3}
+  - tiempo: 28.8
+    carril: 0
+    direccion: 3
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: eb02f347c81b90440aa05680ab856d50, type: 3}
+  - tiempo: 29.4
+    carril: 1
+    direccion: 2
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: ea07df3b42ca22d4e9cca5f22ae9b6a1, type: 3}
+  - tiempo: 30
+    carril: 3
+    direccion: 2
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 2fc377097ca54044d9bf6cf08e3b9e20, type: 3}
+  - tiempo: 31.2
+    carril: 3
+    direccion: 2
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 0e0b2f6a7490f8c4dbd4b9e64de826e5, type: 3}
+  - tiempo: 31.8
+    carril: 2
+    direccion: 0
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 8e0dbc04e554af54ba5d4ced030bd8a1, type: 3}
+  - tiempo: 32.4
+    carril: 0
+    direccion: 0
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 70718c095eff8d94d855c6c3c7cde2cf, type: 3}
+  - tiempo: 38.4
+    carril: 3
+    direccion: 1
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 15ce6dcbcf3cada419d9c610f694a2ac, type: 3}
+  - tiempo: 39
+    carril: 3
+    direccion: 1
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 15ce6dcbcf3cada419d9c610f694a2ac, type: 3}
+  - tiempo: 39.6
+    carril: 1
+    direccion: 2
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: cf2e3b4718b030a40821d0d72b83e5f0, type: 3}
+  - tiempo: 40.2
+    carril: 0
+    direccion: 2
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 7450558ec24b1614d9e403f7b12f7959, type: 3}
+  - tiempo: 40.8
+    carril: 3
+    direccion: 1
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 54d7de0b034b64e40bd6053d3f24887d, type: 3}
+  - tiempo: 41.4
+    carril: 3
+    direccion: 1
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 54d7de0b034b64e40bd6053d3f24887d, type: 3}
+  - tiempo: 42
+    carril: 2
+    direccion: 0
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 4f6cdde34de57be4f879a9410652ef90, type: 3}
+  - tiempo: 42.6
+    carril: 0
+    direccion: 0
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: c9622ae53fafbca47a7e9fd649de1d5d, type: 3}
+  - tiempo: 43.2
+    carril: 3
+    direccion: 1
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 026f5e50094d8c049ac1b08acddb7cc3, type: 3}
+  - tiempo: 43.8
+    carril: 2
+    direccion: 1
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 54d7de0b034b64e40bd6053d3f24887d, type: 3}
+  - tiempo: 44.4
+    carril: 1
+    direccion: 2
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 2fc377097ca54044d9bf6cf08e3b9e20, type: 3}
+  - tiempo: 45
+    carril: 0
+    direccion: 2
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: ea07df3b42ca22d4e9cca5f22ae9b6a1, type: 3}
+  - tiempo: 45.6
+    carril: 1
+    direccion: 3
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: ef7cdde3458ae3545a90736f60af273f, type: 3}
+  - tiempo: 46.2
+    carril: 2
+    direccion: 3
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 169a68baf2a17874f8fd2d718b5bf5c5, type: 3}
+  - tiempo: 46.8
+    carril: 3
+    direccion: 1
+    duracion: 1.2
+    sonido: {fileID: 8300000, guid: 6f4025ee684676d43a63fa46417f3c7e, type: 3}
+  - tiempo: 50.4
+    carril: 2
+    direccion: 1
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: fb2065bc628d4c147a39cbc98e7a726e, type: 3}
+  - tiempo: 51
+    carril: 3
+    direccion: 2
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 104dfc86ca874134fa07c72c0dc620f6, type: 3}
+  - tiempo: 51.6
+    carril: 2
+    direccion: 2
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 2fc377097ca54044d9bf6cf08e3b9e20, type: 3}
+  - tiempo: 52.2
+    carril: 0
+    direccion: 0
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: c9622ae53fafbca47a7e9fd649de1d5d, type: 3}
+  - tiempo: 52.8
+    carril: 1
+    direccion: 0
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 8e0dbc04e554af54ba5d4ced030bd8a1, type: 3}
+  - tiempo: 53.4
+    carril: 2
+    direccion: 2
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 0e0b2f6a7490f8c4dbd4b9e64de826e5, type: 3}
+  - tiempo: 54
+    carril: 1
+    direccion: 2
+    duracion: 0.3
+    sonido: {fileID: 8300000, guid: b9861e2c47921044b8f608a0fbd637a6, type: 3}
+  - tiempo: 54.3
+    carril: 2
+    direccion: 2
+    duracion: 0.3
+    sonido: {fileID: 8300000, guid: 462541fff10b41741b2a8f6cb45fd521, type: 3}
+  - tiempo: 54.6
+    carril: 3
+    direccion: 2
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 104dfc86ca874134fa07c72c0dc620f6, type: 3}
+  - tiempo: 55.2
+    carril: 2
+    direccion: 1
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: fb2065bc628d4c147a39cbc98e7a726e, type: 3}
+  - tiempo: 55.8
+    carril: 0
+    direccion: 1
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: e310a824d8c39434baa6584338a01c94, type: 3}
+  - tiempo: 56.4
+    carril: 2
+    direccion: 0
+    duracion: 0.3
+    sonido: {fileID: 8300000, guid: 647b49311882ef14ca7208ab1dc69f2d, type: 3}
+  - tiempo: 56.7
+    carril: 3
+    direccion: 0
+    duracion: 0.3
+    sonido: {fileID: 8300000, guid: 3b7fda82ce05b14498c2f61b2a15751d, type: 3}
+  - tiempo: 57
+    carril: 1
+    direccion: 0
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 4f6cdde34de57be4f879a9410652ef90, type: 3}
+  - tiempo: 57.6
+    carril: 0
+    direccion: 2
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: ea07df3b42ca22d4e9cca5f22ae9b6a1, type: 3}
+  - tiempo: 58.2
+    carril: 1
+    direccion: 2
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 2fc377097ca54044d9bf6cf08e3b9e20, type: 3}
+  - tiempo: 58.8
+    carril: 0
+    direccion: 0
+    duracion: 0.3
+    sonido: {fileID: 8300000, guid: 244e1e0c0e5d9e2468ab9c8cf7bde8d2, type: 3}
+  - tiempo: 59.1
+    carril: 1
+    direccion: 0
+    duracion: 0.3
+    sonido: {fileID: 8300000, guid: 647b49311882ef14ca7208ab1dc69f2d, type: 3}
+  - tiempo: 59.4
+    carril: 3
+    direccion: 0
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: a8e8ebffcb5220c4a98fc8d2ca68a1b8, type: 3}
+  - tiempo: 60
+    carril: 1
+    direccion: 3
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: ef7cdde3458ae3545a90736f60af273f, type: 3}
+  - tiempo: 60.6
+    carril: 2
+    direccion: 3
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 77bb6f3dcacdc5d45a3fdb791c188d7d, type: 3}
+  - tiempo: 61.2
+    carril: 3
+    direccion: 1
+    duracion: 1.2
+    sonido: {fileID: 8300000, guid: 8791d4ec93bbe194db742149324c8d48, type: 3}
+  - tiempo: 62.4
+    carril: 0
+    direccion: 1
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 0bb77eaed154fff4399675d34f5076d5, type: 3}
+  - tiempo: 63
+    carril: 1
+    direccion: 3
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: ef7cdde3458ae3545a90736f60af273f, type: 3}
+  - tiempo: 63.6
+    carril: 2
+    direccion: 3
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 77bb6f3dcacdc5d45a3fdb791c188d7d, type: 3}
+  - tiempo: 64.2
+    carril: 3
+    direccion: 0
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: e9824406a5c29674ca94cafb580165e1, type: 3}
+  - tiempo: 64.8
+    carril: 2
+    direccion: 0
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: a8e8ebffcb5220c4a98fc8d2ca68a1b8, type: 3}
+  - tiempo: 65.4
+    carril: 1
+    direccion: 3
+    duracion: 0.6
+    sonido: {fileID: 8300000, guid: 77bb6f3dcacdc5d45a3fdb791c188d7d, type: 3}
+  - tiempo: 66
+    carril: 1
+    direccion: 3
+    duracion: 1.2
+    sonido: {fileID: 8300000, guid: 3fddb4e629fb60c4ab044fad34a74b4c, type: 3}
+  notasRival:
+  - tiempo: 4.8
+    direccion: 1
+    duracion: 0.6
+  - tiempo: 5.4
+    direccion: 0
+    duracion: 0.6
+  - tiempo: 6
+    direccion: 2
+    duracion: 0.6
+  - tiempo: 6.6
+    direccion: 0
+    duracion: 0.3
+  - tiempo: 6.9
+    direccion: 1
+    duracion: 0.3
+  - tiempo: 7.2
+    direccion: 2
+    duracion: 0.6
+  - tiempo: 7.8
+    direccion: 1
+    duracion: 0.6
+  - tiempo: 8.4
+    direccion: 2
+    duracion: 1.2
+  - tiempo: 14.4
+    direccion: 3
+    duracion: 0.6
+  - tiempo: 15
+    direccion: 2
+    duracion: 0.6
+  - tiempo: 15.6
+    direccion: 3
+    duracion: 0.6
+  - tiempo: 16.2
+    direccion: 2
+    duracion: 0.3
+  - tiempo: 16.5
+    direccion: 1
+    duracion: 0.3
+  - tiempo: 16.8
+    direccion: 0
+    duracion: 0.6
+  - tiempo: 17.4
+    direccion: 2
+    duracion: 0.6
+  - tiempo: 18
+    direccion: 1
+    duracion: 1.2
+  - tiempo: 33.6
+    direccion: 2
+    duracion: 0.6
+  - tiempo: 34.2
+    direccion: 1
+    duracion: 0.6
+  - tiempo: 34.8
+    direccion: 3
+    duracion: 0.6
+  - tiempo: 35.4
+    direccion: 0
+    duracion: 0.3
+  - tiempo: 35.7
+    direccion: 1
+    duracion: 0.3
+  - tiempo: 36
+    direccion: 2
+    duracion: 0.6
+  - tiempo: 36.6
+    direccion: 0
+    duracion: 0.6
+  - tiempo: 37.2
+    direccion: 1
+    duracion: 1.2
+  - tiempo: 48
+    direccion: 3
+    duracion: 0.6
+  - tiempo: 48.6
+    direccion: 0
+    duracion: 0.6
+  - tiempo: 49.2
+    direccion: 1
+    duracion: 0.6
+  - tiempo: 49.8
+    direccion: 2
+    duracion: 0.6
